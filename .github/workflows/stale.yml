@@ -3,6 +3,7 @@ name: Mark stale issues
 on:
     schedule:
         - cron: "0 13 * * 0"
+          timezone: "Europe/Berlin"
 
 permissions:
     contents: read
